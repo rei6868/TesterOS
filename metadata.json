@@ -1,0 +1,5 @@
+{
+  "name": "TesterOS",
+  "description": "A modern, professional dashboard for QA Engineers to manage sprint planning, test coverage, and knowledge base notes using the PARA method.",
+  "requestFramePermissions": []
+}
